@@ -22,7 +22,7 @@
 * [Evaluation](Evaluation) - оценка идей тремя экспертами и выбор проекта.
 * [Concept](Concept) - концепция, устав, классификация, ограничения и экономика проекта.
 * [Stakeholders](Stakeholders) - заинтересованные стороны и матрица «интерес / влияние».
-* [Non-functional-requirements](Non-functional-requirements)
+* [Non-functional-requirements](https://github.com/kr1sht/project/wiki/Non%E2%80%90functional-Requirements)
 
 ## Выбранный проект
 
