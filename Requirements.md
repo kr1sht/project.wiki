@@ -139,8 +139,8 @@
 Подробное описание функций будет размещено на отдельных страницах Wiki:
 
 - [Registration and Login](https://github.com/kr1sht/project/wiki/Registration%E2%80%90and%E2%80%90Login)
-- [Notes-Import](Notes-Import)
-- [Card-Generation](Card-Generation)
-- [Card-Management](Card-Management)
-- [Study-Sets](Study-Sets)
-- [Card-Review-and-Progress](Card-Review-and-Progress)
+- [Notes Import](https://github.com/kr1sht/project/wiki/Notes-Import)
+- [Card Generation](Card-Generation)
+- [Card Management](Card-Management)
+- [Study Sets](Study-Sets)
+- [Card Review and Progress](Card-Review-and-Progress)
