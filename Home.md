@@ -24,6 +24,7 @@
 * [Stakeholders](Stakeholders) - заинтересованные стороны и матрица «интерес / влияние».
 * [Non-functional-requirements](https://github.com/kr1sht/project/wiki/Non%E2%80%90functional-Requirements) - нефункциональные требования и измеримые показатели качества.
 * [Architecture](https://github.com/kr1sht/project/wiki/Architecture) - архитектура StudyCards, описание компонентов и диаграмма HLD.
+* [WBS](https://github.com/kr1sht/project/wiki/WBS) - иерархическая структура работ проекта с основными этапами и задачами.
 
 ## Выбранный проект
 
